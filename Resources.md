@@ -1,4 +1,3 @@
-# Resources
 A place to dump links for later.
 
 ## Frontend
